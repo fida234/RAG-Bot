@@ -153,13 +153,7 @@ This brings a **QA / software-testing mindset to AI** — treating LLM answers a
 
 ---
 
-## 👤 Author
 
-**Muhammed Rebin Najeeb** — QA Automation Engineer transitioning into AI / GenAI Engineering.
-
-- GitHub: [@rebinnajeeb](https://github.com/rebinnajeeb)
-- LinkedIn: [rebin-najeeb](https://linkedin.com/in/rebin-najeeb)
-- Email: rebinnajeeb2@gmail.com
 
 ---
 
