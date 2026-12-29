@@ -28,12 +28,12 @@ correctness = GEval(
 
 # 4. Golden dataset: questions + correct answers (keep it small: 3-4)
 golden_dataset = [
-    {"question": "What is Muhammed's current job role?",
-     "expected": "QA Automation Engineer at Cognizant Technology Solutions."},
+    {"question": "where is fida's place ",
+     "expected": "kozhikode at kottayam"},
     {"question": "Which certification does he hold?",
-     "expected": "Anthropic Claude Certified Architect."},
+     "expected": "Machine Learning NPTEL certificate"},
     {"question": "Name one AI project he built.",
-     "expected": "The AI Mock Interview Coach (FastAPI + Streamlit + Claude + Docker)."},
+     "expected": "The AI Mock Interview Coach "},
 ]
 
 # 5. Run RAG -> build a test case -> let DeepEval grade it
