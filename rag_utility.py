@@ -9,7 +9,7 @@ from langchain_anthropic import ChatAnthropic
 from langchain_classic.chains import RetrievalQA
 from langchain_core.prompts import PromptTemplate
 
-RESUME_PDF = "Muhammed_Rebin_Najeeb_Resume.pdf"
+RESUME_PDF = "fida fathima_k.pdf"
 INDEX_NAME = "resume-rag"
 
 
@@ -50,10 +50,10 @@ def build_qa_chain(anthropic_api_key: str, pinecone_api_key: str):
         input_variables=["context", "question"],
         template=(
             "You are an assistant that answers questions ONLY about "
-            "Muhammed Rebin Najeeb's resume.\n\n"
+            "fida fathima k resume_pdf"\n\n"
             "Use ONLY the resume context below. If the answer is not in the "
             "context, reply EXACTLY with:\n"
-            "\"I can only answer questions about Muhammed Rebin Najeeb's resume.\"\n"
+            "\"I can only answer questions about fida fathima k's resume.\"\n"
             "Do not use any outside knowledge.\n\n"
             "Resume context:\n{context}\n\n"
             "Question: {question}\n\n"
