@@ -11,9 +11,7 @@ Built to answer **only** from the resume (it politely refuses off-topic question
 ![DeepEval](https://img.shields.io/badge/DeepEval-LLM%20Eval-6E56CF)
 ![Streamlit](https://img.shields.io/badge/Streamlit-App-FF4B4B?logo=streamlit&logoColor=white)
 
-> 🔗 **Live demo:** [ragbot-eval.streamlit.app](https://ragbot-eval.streamlit.app)
 
----
 
 ## ✨ Features
 
@@ -124,8 +122,8 @@ python evaluate.py
 
 **Sample output:**
 ```
-Q:      What is the current job role?
-RAG:    QA Automation Engineer at Cognizant Technology Solutions.
+Q:  where is your place 
+RAG:  kozhikode in kerala
 Score:  0.95  (pass >= 0.5)
 Reason: The actual output matches the expected role and employer exactly.
 ----------------------------------------------------------------------
