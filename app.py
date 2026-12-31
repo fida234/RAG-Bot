@@ -1,9 +1,9 @@
 import streamlit as st
 from rag_utility import build_qa_chain, ask
 
-st.set_page_config(page_title="Ask About Rebin", page_icon="🤖")
-st.title("🤖 Ask About Rebin")
-st.caption("Ask me anything about Muhammed Rebin Najeeb's resume!")
+st.set_page_config(page_title="Ask About Fida", page_icon="🤖")
+st.title("🤖 Ask About Fida")
+st.caption("Ask me anything about fida fathima's Resume!")
 
 @st.cache_resource
 def load_chain():
