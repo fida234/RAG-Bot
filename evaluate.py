@@ -29,7 +29,7 @@ correctness = GEval(
 # 4. Golden dataset: questions + correct answers (keep it small: 3-4)
 golden_dataset = [
     {"question": "where is fida's place ",
-     "expected": "kozhikode at kottayam"},
+     "expected": "kozhikode" },
     {"question": "Which certification does he hold?",
      "expected": "Machine Learning NPTEL certificate"},
     {"question": "Name one AI project he built.",
